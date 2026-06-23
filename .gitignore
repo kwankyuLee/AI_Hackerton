@@ -18,6 +18,9 @@ build/
 # === Claude Code 로컬 설정 ===
 .claude/
 
+# === 서비스 개발물(별도 repo로 배포) — 준비자료 repo에는 미포함 ===
+02_개발/
+
 # === OS/에디터 ===
 .DS_Store
 Thumbs.db
