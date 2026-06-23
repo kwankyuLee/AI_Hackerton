@@ -1,0 +1,23 @@
+# === 보안: 인증정보 절대 커밋 금지 ===
+.env
+.env.*
+*.env
+AI해커톤_사전셋팅.txt
+**/secrets*
+**/*credential*
+*.pem
+*.key
+
+# === 의존성/빌드 산출물 ===
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# === OS/에디터 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
